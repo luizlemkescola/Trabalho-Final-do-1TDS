@@ -15,7 +15,7 @@ Este projeto é um **sistema de gerenciamento de detetives** desenvolvido em *C*
 - Atualizar total de casos resolvidos
 
 ## Opções do Menu
-1. Cadastrar detetive
+1. Cadastrar 
 2. Registrar novo caso
 3. Buscar detetive
 4. Calcular salario
