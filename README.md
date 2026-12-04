@@ -3,7 +3,7 @@ Oi sou o Luiz Henrique Lemke, E este repositorio é sobre meu ultimo trabalho do
 Aqui vou deixar 2 codigos: 1 de Banco de Dados na linguagem de SQlite e outro em C, também vou estar deixando o desenho do banco de dados.
 
 # Projeto: Sistema de Detetives
-## Projeto final do Curso do - 1º TDS (Técnico em Desenvolvimento de Sistemas);
+## Projeto final do Curso do - 1º TDS (Técnico em Desenvolvimento de Sistemas)
 
 Este projeto é um **sistema de gerenciamento de detetives** desenvolvido em *C* que funciona direto pelo terminal. Ele utiliza uma `struct` para armazenar os dados dos agentes, registrar casos e calcular salários com bônus.
 
@@ -18,7 +18,7 @@ Este projeto é um **sistema de gerenciamento de detetives** desenvolvido em *C*
 1. Cadastrar detetive
 2. Registrar novo caso
 3. Buscar detetive
-4. Calcular salario do detetive
+4. Calcular salario
 5. Registrar casos resolvidos
 6. Sair
 
@@ -30,6 +30,11 @@ A função calcularSalario() calcula a remuneração total de um detetive somand
 <img width="707" height="307" alt="image" src="https://github.com/user-attachments/assets/e0dc9241-20d9-4bfa-b230-67cfe3dd2772" />
 
 Este código em C cria um sistema de agência de detetives que funciona direto pelo terminal ele utiliza uma struct para cadastrar, listar e buscar até 5 agentes, calcular o salário final com bônus por casos resolvidos e ainda inclui um mini jogo onde o jogador investiga 5 locais diferentes para encontrar pistas e descobrir o culpado.
+
+
+<img width="1032" height="787" alt="image" src="https://github.com/user-attachments/assets/b3ad6d0c-c047-486b-8829-0024988d72ca" />
+Draw.io Desenho do Banco de dados.
+
 
 
 
